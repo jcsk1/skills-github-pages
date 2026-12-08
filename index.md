@@ -1,3 +1,4 @@
 ---
-title: Welcome to my blog!
+title: Welcome to Jacky's blog!
 ---
+##Day0 of Learning
